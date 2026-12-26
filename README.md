@@ -166,5 +166,3 @@ def verify_webhook(body: bytes, signature: str, secret: str) -> bool:
 ## License
 
 [MIT](./LICENSE) © Vobiz
-
-**Maintainer:** Piyush Sahoo · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
