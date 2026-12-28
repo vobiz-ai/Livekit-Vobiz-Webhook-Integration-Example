@@ -44,8 +44,8 @@ No tunnel or public URL is needed: the worker connects out to LiveKit.
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/vobiz-ai/Livekit-Vobiz-Webhook-Integration-Example.git
-cd Livekit-Vobiz-Webhook-Integration-Example
+git clone https://github.com/vobiz-ai/vobiz-livekit-webhooks.git
+cd vobiz-livekit-webhooks
 ```
 
 ### 2. Install the dependencies
@@ -152,14 +152,14 @@ def verify_webhook(body: bytes, signature: str, secret: str) -> bool:
 
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/livekit-vobiz-webhook-integration-example)
 - [Reference](./REFERENCE.md): the full call flow, file layout, endpoints and customization notes
-- [LiveKit call transfer: send callers to staff](https://github.com/vobiz-ai/Vobiz-Livekit-Call-Transfer-Example): transfer callers to a person.
-- [LiveKit all-in-one voice agent for Vobiz](https://github.com/vobiz-ai/Livekit-Vobiz-All-feature-Example): AMD, handoffs, DTMF and transfers in one agent.
+- [LiveKit call transfer: send callers to staff](https://github.com/vobiz-ai/vobiz-livekit-call-transfer): transfer callers to a person.
+- [LiveKit all-in-one voice agent for Vobiz](https://github.com/vobiz-ai/vobiz-livekit-all-features): AMD, handoffs, DTMF and transfers in one agent.
 - [Validate callbacks: verify Vobiz signatures](https://www.vobiz.ai/docs/concepts/validating-callbacks): how Vobiz signs its own callbacks.
 - [LiveKit and Vobiz: real-time AI calls on SIP](https://www.vobiz.ai/docs/integrations/livekit): set up the Vobiz and LiveKit trunks.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Livekit-Vobiz-Webhook-Integration-Example/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-livekit-webhooks/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
